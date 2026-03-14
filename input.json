@@ -1,0 +1,45 @@
+{
+  "oneLiners": [
+    "// A SQL query walks into a bar, sees two tables, and asks: 'Can I JOIN you?'",
+    "// There are only 10 types of people in the world: those who understand binary and those who don't."
+  ],
+  "blockComments": [
+    "/*\n * Why do programmers prefer dark mode?\n * Because light attracts bugs.\n */",
+    "/*\n * What's a programmer's favorite hangout place?\n * Foo Bar.\n */"
+  ],
+  "cssComments": [
+    "/* This margin was brought to you by existential dread */",
+    "/* If you're reading this, the CSS has already won */"
+  ],
+  "htmlComments": [
+    "<!-- This div is load-bearing. Do not remove. -->",
+    "<!-- Here be dragons (and also some buttons) -->"
+  ],
+  "variableSuffixes": [
+    "nothingToSeeHere",
+    "definitelyNotABug",
+    "pleaseDoNotRefactorThis",
+    "worksOnMyMachine",
+    "todoFixBeforeDemo"
+  ],
+  "consoleLogs": [
+    "console.log('This code is powered by pizza and regret.');",
+    "console.log('Bug? No, that is a feature in disguise.');",
+    "console.log('If you see this in production, we have already lost.');"
+  ],
+  "bannerMessages": [
+    "// ERROR: Success",
+    "// WARNING: Everything is fine. Probably.",
+    "// CRITICAL: Developer needs coffee"
+  ],
+  "asciiArt": [],
+  "changelogEntries": [
+    "- Replaced all semicolons with emotional support semicolons",
+    "- Fixed bug where app worked correctly (now it doesn't, as intended)",
+    "- Migrated from mass to energy (E=mc² compliance)"
+  ],
+  "metadata": {
+    "label": "jokester",
+    "changelogTitle": "Fictional Changelog"
+  }
+}
